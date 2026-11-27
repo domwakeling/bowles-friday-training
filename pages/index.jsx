@@ -62,7 +62,7 @@ const IndexPage = () => {
       <h2>
         Friday Night Training
       </h2>
-      { user ? (
+      {/* { user ? (
         <>
           {user.racers && user.racers.length > 0 ? (
             <div>
@@ -139,7 +139,8 @@ const IndexPage = () => {
             ?
           </p>
         </>
-      )}
+      )} */}
+      <p>Booking for training is now via the ClubPal website or app.</p>
     </div>
   );
 };
